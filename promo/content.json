@@ -1,0 +1,192 @@
+{
+  "_rules": "Each entry is one day's promo post. format: carousel | image | reel. Gurbani tuks (field 'gurbani') must be verified word-for-word on sikhitothemax.org or searchgurbani.com before posting; never let TTS read Gurbani aloud (voiceover only speaks the meaning in Hindi). Gurmukhi spelling of Waheguru: ਵਾਹਿਗੁਰੂ.",
+  "posts": [
+    {
+      "id": 1, "format": "carousel", "theme": "What the app does",
+      "slides": [
+        {"kind": "cover", "pa": "ਰੋਜ਼ ਦਾ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ, ਹੁਣ ਹੋਰ ਸੌਖਾ", "en": "Your daily Waheguru Simran, made simple", "tag": "SWIPE →"},
+        {"kind": "point", "num": "01", "pa": "ਸਿਮਰਨ ਗਿਣੋ", "en": "Count every Waheguru Simran and see your daily progress"},
+        {"kind": "point", "num": "02", "pa": "ਨਿਤਨੇਮ ਇੱਕ ਥਾਂ", "en": "Nitnem banis, always with you"},
+        {"kind": "point", "num": "03", "pa": "ਰੋਜ਼ ਦਾ ਹੁਕਮਨਾਮਾ", "en": "Read the daily Hukamnama every morning"},
+        {"kind": "point", "num": "04", "pa": "ਸੰਗਤ ਨਾਲ ਜੁੜੋ", "en": "Join the global sangat on the Simran leaderboard"},
+        {"kind": "cta", "pa": "ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ", "en": "Download Simran Karo — Android & iPhone"}
+      ],
+      "caption_pa": "ਰੋਜ਼ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ ਦੀ ਆਦਤ ਬਣਾਓ 🙏\nਸਿਮਰਨ ਗਿਣਤੀ, ਨਿਤਨੇਮ, ਰੋਜ਼ ਦਾ ਹੁਕਮਨਾਮਾ ਅਤੇ ਸੰਗਤ ਲੀਡਰਬੋਰਡ — ਸਭ ਇੱਕ ਐਪ ਵਿੱਚ।",
+      "caption_en": "Build a daily Waheguru Simran habit. Simran counter, Nitnem, daily Hukamnama and a global sangat leaderboard — all in one app."
+    },
+    {
+      "id": 2, "format": "image", "theme": "Gurbani — Simran brings peace",
+      "gurbani": "ਸਿਮਰਉ ਸਿਮਰਿ ਸਿਮਰਿ ਸੁਖੁ ਪਾਵਉ ॥",
+      "source": "ਸੁਖਮਨੀ ਸਾਹਿਬ · Sukhmani Sahib",
+      "en": "Meditate, meditate, meditate in remembrance of Him, and find peace.",
+      "caption_pa": "ਸਿਮਰਉ ਸਿਮਰਿ ਸਿਮਰਿ ਸੁਖੁ ਪਾਵਉ ॥\nਅੱਜ ਕੁਝ ਪਲ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ ਲਈ ਕੱਢੋ 🙏",
+      "caption_en": "Take a few minutes today for Waheguru Simran. Count your Simran with the Simran Karo app."
+    },
+    {
+      "id": 3, "format": "reel", "theme": "Do you do Simran daily? (app intro)",
+      "scenes": [
+        {"pa": "ਕੀ ਤੁਸੀਂ ਰੋਜ਼ ਸਿਮਰਨ ਕਰਦੇ ਹੋ?", "en": "Do you do Simran every day?",
+         "vo": "वाहेगुरु जी का खालसा, वाहेगुरु जी की फ़तेह। क्या आप रोज़ वाहेगुरु सिमरन करते हैं?",
+         "sub": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh. Kya aap roz Waheguru Simran karte hain?"},
+        {"pa": "ਗਿਣਤੀ ਭੁੱਲ ਜਾਂਦੀ ਹੈ?", "en": "Lose count?",
+         "vo": "कई बार गिनती भूल जाते हैं, या रोज़ का नियम टूट जाता है।",
+         "sub": "Kai baar ginti bhool jaate hain, ya roz ka niyam toot jaata hai."},
+        {"pa": "ਸਿਮਰਨ ਕਰੋ ਐਪ", "en": "Simran Karo app",
+         "vo": "सिमरन करो ऐप में अपना हर सिमरन गिनिए, और अपनी रोज़ की प्रगति देखिए।",
+         "sub": "Simran Karo app mein apna har Simran giniye, aur apni roz ki pragati dekhiye."},
+        {"pa": "ਨਿਤਨੇਮ · ਹੁਕਮਨਾਮਾ · ਸੰਗਤ", "en": "Nitnem · Hukamnama · Sangat",
+         "vo": "साथ में नितनेम, रोज़ का हुकमनामा, और दुनिया भर की संगत के साथ लीडरबोर्ड।",
+         "sub": "Saath mein Nitnem, roz ka Hukamnama, aur duniya bhar ki sangat ke saath leaderboard."},
+        {"pa": "ਅੱਜ ਹੀ ਡਾਊਨਲੋਡ ਕਰੋ", "en": "Download today · simrankaro.com",
+         "vo": "आज ही सिमरन करो ऐप डाउनलोड कीजिए। लिंक कैप्शन में है।",
+         "sub": "Aaj hi Simran Karo app download kijiye. Link caption mein hai."}
+      ],
+      "caption_pa": "ਰੋਜ਼ ਸਿਮਰਨ, ਬਿਨਾ ਗਿਣਤੀ ਭੁੱਲੇ 🙏",
+      "caption_en": "Never lose count of your Waheguru Simran again. Counter, Nitnem, daily Hukamnama and the sangat leaderboard."
+    },
+    {
+      "id": 4, "format": "carousel", "theme": "Building an Amrit Vela habit",
+      "slides": [
+        {"kind": "cover", "pa": "ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਕਿਵੇਂ ਬਣਾਈਏ?", "en": "5 simple steps to an Amrit Vela habit", "tag": "SWIPE →"},
+        {"kind": "gurbani", "gurbani": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥", "source": "ਜਪੁਜੀ ਸਾਹਿਬ · Japji Sahib", "en": "In the ambrosial hours before dawn, chant the True Name and contemplate His glorious greatness."},
+        {"kind": "point", "num": "01", "pa": "ਰਾਤ ਨੂੰ ਜਲਦੀ ਸੌਂਵੋ", "en": "Sleep early — Amrit Vela starts the night before"},
+        {"kind": "point", "num": "02", "pa": "ਰੋਜ਼ ਇੱਕੋ ਸਮੇਂ ਉੱਠੋ", "en": "Wake up at the same time every day"},
+        {"kind": "point", "num": "03", "pa": "ਛੋਟੇ ਟੀਚੇ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ", "en": "Start small — even 10 minutes of Simran counts"},
+        {"kind": "point", "num": "04", "pa": "ਆਪਣਾ ਸਿਮਰਨ ਗਿਣੋ", "en": "Track your Simran in the Simran Karo app"},
+        {"kind": "cta", "pa": "ਕੱਲ੍ਹ ਸਵੇਰੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ", "en": "Start tomorrow morning · simrankaro.com"}
+      ],
+      "caption_pa": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥\nਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਲਈ 5 ਸੌਖੇ ਕਦਮ 🌅",
+      "caption_en": "5 simple steps to build an Amrit Vela habit. Save this post and start tomorrow morning."
+    },
+    {
+      "id": 5, "format": "image", "theme": "Gurbani — inspire others (share the app)",
+      "gurbani": "ਆਪਿ ਜਪਹੁ ਅਵਰਾ ਨਾਮੁ ਜਪਾਵਹੁ ॥",
+      "source": "ਸੁਖਮਨੀ ਸਾਹਿਬ · Sukhmani Sahib",
+      "en": "Chant the Naam yourself, and inspire others to chant it.",
+      "caption_pa": "ਆਪਿ ਜਪਹੁ ਅਵਰਾ ਨਾਮੁ ਜਪਾਵਹੁ ॥\nਇਹ ਪੋਸਟ ਆਪਣੇ ਪਰਿਵਾਰ ਅਤੇ ਦੋਸਤਾਂ ਨਾਲ ਸ਼ੇਅਰ ਕਰੋ 🙏",
+      "caption_en": "Share this with your family and friends, and do Simran together on the Simran Karo app."
+    },
+    {
+      "id": 6, "format": "reel", "theme": "Gurbani — rise early and meditate",
+      "scenes": [
+        {"gurbani": "ਗੁਰ ਸਤਿਗੁਰ ਕਾ ਜੋ ਸਿਖੁ ਅਖਾਏ ਸੁ ਭਲਕੇ ਉਠਿ ਹਰਿ ਨਾਮੁ ਧਿਆਵੈ ॥", "source": "ਗਉੜੀ ਕੀ ਵਾਰ ਮਹਲਾ ੪", "en": "One who calls himself a Sikh of the Guru rises early and meditates on the Naam.",
+         "vo": "गुरबाणी हमें सिखाती है कि गुरु का सिख सुबह जल्दी उठकर नाम जपता है।",
+         "sub": "Gurbani humein sikhaati hai ki Guru ka Sikh subah jaldi uthkar Naam japta hai."},
+        {"pa": "ਸਵੇਰ ਦੀ ਸ਼ੁਰੂਆਤ ਸਿਮਰਨ ਨਾਲ", "en": "Start your morning with Simran",
+         "vo": "अपने दिन की शुरुआत वाहेगुरु सिमरन से कीजिए।",
+         "sub": "Apne din ki shuruaat Waheguru Simran se kijiye."},
+        {"pa": "ਹਰ ਸਿਮਰਨ ਗਿਣੋ", "en": "Count every Simran",
+         "vo": "सिमरन करो ऐप में अपना सिमरन गिनिए, और संगत के साथ जुड़िए।",
+         "sub": "Simran Karo app mein apna Simran giniye, aur sangat ke saath judiye."},
+        {"pa": "ਅੱਜ ਹੀ ਡਾਊਨਲੋਡ ਕਰੋ", "en": "Download today · simrankaro.com",
+         "vo": "लिंक कैप्शन में है। वाहेगुरु जी का खालसा, वाहेगुरु जी की फ़तेह।",
+         "sub": "Link caption mein hai. Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh."}
+      ],
+      "caption_pa": "ਗੁਰ ਸਤਿਗੁਰ ਕਾ ਜੋ ਸਿਖੁ ਅਖਾਏ ਸੁ ਭਲਕੇ ਉਠਿ ਹਰਿ ਨਾਮੁ ਧਿਆਵੈ ॥\nਸਵੇਰ ਦੀ ਸ਼ੁਰੂਆਤ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ ਨਾਲ 🌅",
+      "caption_en": "Start every morning with Waheguru Simran."
+    },
+    {
+      "id": 7, "format": "image", "theme": "Gurbani — Waheguru Gurmantar",
+      "gurbani": "ਵਾਹਿਗੁਰੂ ਗੁਰਮੰਤ੍ਰ ਹੈ ਜਪਿ ਹਉਮੈ ਖੋਈ ॥",
+      "source": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ · ਵਾਰ ੧੩",
+      "en": "Waheguru is the Gurmantar — chanting it, the ego is lost.",
+      "caption_pa": "ਵਾਹਿਗੁਰੂ ਗੁਰਮੰਤ੍ਰ ਹੈ ਜਪਿ ਹਉਮੈ ਖੋਈ ॥\nਅੱਜ ਤੁਸੀਂ ਕਿੰਨਾ ਸਿਮਰਨ ਕੀਤਾ? 🙏",
+      "caption_en": "How much Waheguru Simran did you do today? Count it on the Simran Karo app."
+    },
+    {
+      "id": 8, "format": "carousel", "theme": "30 Days of Simran challenge",
+      "slides": [
+        {"kind": "cover", "pa": "30 ਦਿਨ ਸਿਮਰਨ ਚੈਲੇਂਜ", "en": "#30DaysOfSimran — are you in?", "tag": "SWIPE →"},
+        {"kind": "point", "num": "01", "pa": "ਰੋਜ਼ ਸਿਮਰਨ ਕਰੋ", "en": "Do Waheguru Simran every day for 30 days"},
+        {"kind": "point", "num": "02", "pa": "ਐਪ ਵਿੱਚ ਗਿਣੋ", "en": "Count it in the Simran Karo app"},
+        {"kind": "point", "num": "03", "pa": "ਸਟੋਰੀ ਸ਼ੇਅਰ ਕਰੋ", "en": "Share your count on your story and tag @simrankaro.app"},
+        {"kind": "point", "num": "04", "pa": "ਦੋਸਤਾਂ ਨੂੰ ਨਾਲ ਜੋੜੋ", "en": "Invite 2 friends to join you"},
+        {"kind": "cta", "pa": "ਅੱਜ ਦਿਨ 1 ਹੈ", "en": "Today is Day 1 · simrankaro.com"}
+      ],
+      "caption_pa": "30 ਦਿਨ, ਰੋਜ਼ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ 🙏\nਸਟੋਰੀ ਵਿੱਚ @simrankaro.app ਟੈਗ ਕਰੋ ਅਤੇ #30DaysOfSimran ਵਰਤੋ।",
+      "caption_en": "Join the #30DaysOfSimran challenge: Simran every day, count it in the app, share your story and tag @simrankaro.app."
+    },
+    {
+      "id": 9, "format": "image", "theme": "Engagement question",
+      "headline_pa": "ਅੱਜ ਤੁਸੀਂ ਕਿੰਨਾ ਸਿਮਰਨ ਕੀਤਾ?",
+      "en": "How much Simran did you do today? Comment below 👇",
+      "sub_pa": "ਕਮੈਂਟ ਵਿੱਚ ਲਿਖੋ: ਵਾਹਿਗੁਰੂ 🙏",
+      "caption_pa": "ਅੱਜ ਤੁਸੀਂ ਕਿੰਨਾ ਸਿਮਰਨ ਕੀਤਾ? ਕਮੈਂਟ ਵਿੱਚ ਲਿਖੋ 🙏",
+      "caption_en": "How much Simran did you do today? Comment 'Waheguru' and share your count."
+    },
+    {
+      "id": 10, "format": "reel", "theme": "Why daily Simran",
+      "scenes": [
+        {"pa": "ਰੋਜ਼ ਸਿਮਰਨ ਕਿਉਂ?", "en": "Why Simran every day?",
+         "vo": "रोज़ वाहेगुरु सिमरन क्यों करें? तीन बातें।",
+         "sub": "Roz Waheguru Simran kyun karein? Teen baatein."},
+        {"pa": "੧ · ਮਨ ਨੂੰ ਟਿਕਾਅ", "en": "1 · A calmer mind",
+         "vo": "पहली, दिन की भागदौड़ में मन को टिकाव मिलता है।",
+         "sub": "Pehli, din ki bhaagdaud mein mann ko tikaav milta hai."},
+        {"pa": "੨ · ਗੁਰੂ ਨਾਲ ਜੁੜਾਅ", "en": "2 · Connection with Guru",
+         "vo": "दूसरी, हर दिन गुरु से जुड़ने का समय मिलता है।",
+         "sub": "Doosri, har din Guru se judne ka samay milta hai."},
+        {"pa": "੩ · ਸੰਗਤ ਦੀ ਤਾਕਤ", "en": "3 · Strength of the sangat",
+         "vo": "तीसरी, जब पूरी संगत साथ सिमरन करती है, तो हौसला बढ़ता है।",
+         "sub": "Teesri, jab poori sangat saath Simran karti hai, to hausla badhta hai."},
+        {"pa": "ਸਿਮਰਨ ਕਰੋ ਐਪ", "en": "Download · simrankaro.com",
+         "vo": "सिमरन करो ऐप के साथ आज से शुरुआत कीजिए।",
+         "sub": "Simran Karo app ke saath aaj se shuruaat kijiye."}
+      ],
+      "caption_pa": "ਰੋਜ਼ ਸਿਮਰਨ ਕਿਉਂ? 3 ਗੱਲਾਂ 🙏",
+      "caption_en": "Why do Waheguru Simran every day? Start today with the Simran Karo app."
+    },
+    {
+      "id": 11, "format": "carousel", "theme": "Simran with family",
+      "slides": [
+        {"kind": "cover", "pa": "ਪਰਿਵਾਰ ਨਾਲ ਸਿਮਰਨ", "en": "Make Simran a family habit", "tag": "SWIPE →"},
+        {"kind": "point", "num": "01", "pa": "ਇੱਕ ਸਮਾਂ ਤੈਅ ਕਰੋ", "en": "Pick one time a day for the whole family"},
+        {"kind": "point", "num": "02", "pa": "ਬੱਚਿਆਂ ਨੂੰ ਨਾਲ ਬਿਠਾਓ", "en": "Sit together with the kids — they learn by watching"},
+        {"kind": "point", "num": "03", "pa": "ਹੁਕਮਨਾਮਾ ਮਿਲ ਕੇ ਪੜ੍ਹੋ", "en": "Read the daily Hukamnama together"},
+        {"kind": "point", "num": "04", "pa": "ਸਭ ਦਾ ਸਿਮਰਨ ਗਿਣੋ", "en": "Everyone counts their Simran in the app"},
+        {"kind": "cta", "pa": "ਪਰਿਵਾਰ ਨਾਲ ਸ਼ੇਅਰ ਕਰੋ", "en": "Share this with your family · simrankaro.com"}
+      ],
+      "caption_pa": "ਪਰਿਵਾਰ ਨਾਲ ਸਿਮਰਨ ਦੀ ਆਦਤ ਬਣਾਓ 👨‍👩‍👧‍👦🙏",
+      "caption_en": "Make Simran a family habit. Share this with your family group."
+    },
+    {
+      "id": 12, "format": "image", "theme": "Gurbani — Naam is the support",
+      "gurbani": "ਨਾਨਕ ਦੁਖੀਆ ਸਭੁ ਸੰਸਾਰੁ ॥ ਸੋ ਸੁਖੀਆ ਜਿਸੁ ਨਾਮੁ ਅਧਾਰੁ ॥",
+      "source": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "en": "O Nanak, the whole world is suffering; only the one who takes the Naam as support is at peace.",
+      "caption_pa": "ਨਾਨਕ ਦੁਖੀਆ ਸਭੁ ਸੰਸਾਰੁ ॥ ਸੋ ਸੁਖੀਆ ਜਿਸੁ ਨਾਮੁ ਅਧਾਰੁ ॥ 🙏",
+      "caption_en": "Make Naam the support of your day. Do Waheguru Simran with the Simran Karo app."
+    },
+    {
+      "id": 13, "format": "reel", "theme": "Daily Hukamnama in the app",
+      "scenes": [
+        {"pa": "ਰੋਜ਼ ਦਾ ਹੁਕਮਨਾਮਾ", "en": "Daily Hukamnama",
+         "vo": "क्या आप रोज़ का हुकमनामा पढ़ते हैं?",
+         "sub": "Kya aap roz ka Hukamnama padhte hain?"},
+        {"pa": "ਹਰ ਸਵੇਰ ਤੁਹਾਡੇ ਫ਼ੋਨ ਤੇ", "en": "Every morning, on your phone",
+         "vo": "सिमरन करो ऐप में हर दिन का हुकमनामा आपके फ़ोन पर।",
+         "sub": "Simran Karo app mein har din ka Hukamnama aapke phone par."},
+        {"pa": "ਨਿਤਨੇਮ ਅਤੇ ਸਿਮਰਨ", "en": "Plus Nitnem & Simran counter",
+         "vo": "साथ में नितनेम बाणियाँ और सिमरन काउंटर।",
+         "sub": "Saath mein Nitnem baaniyaan aur Simran counter."},
+        {"pa": "ਅੱਜ ਹੀ ਡਾਊਨਲੋਡ ਕਰੋ", "en": "Download · simrankaro.com",
+         "vo": "आज ही डाउनलोड कीजिए। लिंक कैप्शन में है।",
+         "sub": "Aaj hi download kijiye. Link caption mein hai."}
+      ],
+      "caption_pa": "ਰੋਜ਼ ਦਾ ਹੁਕਮਨਾਮਾ, ਨਿਤਨੇਮ ਅਤੇ ਸਿਮਰਨ — ਇੱਕ ਐਪ ਵਿੱਚ 🙏",
+      "caption_en": "Daily Hukamnama, Nitnem and Simran counter — all in the Simran Karo app."
+    },
+    {
+      "id": 14, "format": "carousel", "theme": "Global sangat leaderboard",
+      "slides": [
+        {"kind": "cover", "pa": "ਦੁਨੀਆ ਭਰ ਦੀ ਸੰਗਤ, ਇੱਕ ਸਿਮਰਨ", "en": "One sangat, one Simran, all over the world", "tag": "SWIPE →"},
+        {"kind": "point", "num": "01", "pa": "ਤੁਹਾਡਾ ਸਿਮਰਨ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ", "en": "Every Simran you do is counted"},
+        {"kind": "point", "num": "02", "pa": "ਸੰਗਤ ਦੇ ਕੁੱਲ ਵਿੱਚ ਜੁੜਦਾ ਹੈ", "en": "It adds to the whole sangat's total"},
+        {"kind": "point", "num": "03", "pa": "ਲੀਡਰਬੋਰਡ ਤੇ ਦੇਖੋ", "en": "See the sangat on the global leaderboard"},
+        {"kind": "cta", "pa": "ਸੰਗਤ ਨਾਲ ਜੁੜੋ", "en": "Join the sangat · simrankaro.com"}
+      ],
+      "caption_pa": "ਦੁਨੀਆ ਭਰ ਦੀ ਸੰਗਤ ਮਿਲ ਕੇ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ ਕਰ ਰਹੀ ਹੈ 🌍🙏",
+      "caption_en": "Sangat from all over the world doing Waheguru Simran together. Join them on the Simran Karo leaderboard."
+    }
+  ]
+}
