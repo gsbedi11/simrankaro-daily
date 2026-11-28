@@ -182,8 +182,14 @@ def reel_frame(sc, W=1080, H=1920):
         y = block(d, sc["pa"], PA_B, 104, WHITE, 560, W, W - 280, max_lines=3) + 40
         block(d, sc["en"], EN_SERIF, 50, SAFFRON, y, W, W - 280, max_lines=3)
     # subtitle box (Roman Hindi)
-    sf = font(EN_B, 44)
-    lines = wrap(d, sc["sub"], sf, W - 300)[:3]
+    ss = 44
+    while True:
+        sf = font(EN_B, ss)
+        lines = wrap(d, sc["sub"], sf, W - 300)
+        if len(lines) <= 3 or ss <= 32:
+            break
+        ss -= 2
+    lines = lines[:4]
     bh = 70 * len(lines) + 50
     by = 1500
     layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
