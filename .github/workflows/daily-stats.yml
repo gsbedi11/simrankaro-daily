@@ -1,0 +1,76 @@
+name: Daily Simran stats image
+
+# Fetches the live stats from simrankaro.com, draws images/DATE.jpg and
+# captions/DATE.txt with make_post.py, and commits them. The nightly Claude
+# task starts this with workflow_dispatch and then only posts to IG/FB.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date YYYY-MM-DD (blank = today in IST)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-stats
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Fetch stats
+        id: stats
+        run: |
+          set -euo pipefail
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Kolkata date +%F); fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          mkdir -p stats
+          for i in 1 2 3; do
+            if curl -fsS --max-time 30 -A "Mozilla/5.0 (simrankaro-daily bot)" \
+                 https://www.simrankaro.com/api/global-stats.php -o /tmp/stats.json; then
+              break
+            fi
+            echo "fetch attempt $i failed"; sleep 10
+            [ "$i" = 3 ] && exit 1
+          done
+          cat /tmp/stats.json
+          python3 - "$DATE" <<'PY'
+          import json, sys
+          d = json.load(open("/tmp/stats.json"))
+          # Accept the numbers at top level or one level down (e.g. under "data").
+          if "today_total" not in d:
+              d = next((v for v in d.values() if isinstance(v, dict) and "today_total" in v), d)
+          keys = ["today_total", "week_total", "month_total", "all_time_total"]
+          nums = {k: int(str(d[k]).replace(",", "")) for k in keys}
+          nums["date"] = sys.argv[1]
+          json.dump(nums, open(f"stats/{sys.argv[1]}.json", "w"), indent=2)
+          print(" ".join(str(nums[k]) for k in keys), file=open("/tmp/args", "w"))
+          PY
+
+      - name: Draw image and caption
+        run: python3 make_post.py $(cat /tmp/args) "${{ steps.stats.outputs.date }}"
+
+      - name: Commit
+        run: |
+          DATE="${{ steps.stats.outputs.date }}"
+          git config user.name "simrankaro-bot"
+          git config user.email "simrankaro-bot@users.noreply.github.com"
+          git add "images/$DATE.jpg" "captions/$DATE.txt" "stats/$DATE.json"
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Daily post $DATE"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
