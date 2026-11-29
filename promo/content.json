@@ -47,7 +47,7 @@
     {
       "id": 4, "format": "carousel", "theme": "Building an Amrit Vela habit",
       "slides": [
-        {"kind": "cover", "pa": "ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਕਿਵੇਂ ਬਣਾਈਏ?", "en": "5 simple steps to an Amrit Vela habit", "tag": "SWIPE →"},
+        {"kind": "cover", "pa": "ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਕਿਵੇਂ ਬਣਾਈਏ?", "en": "4 simple steps to an Amrit Vela habit", "tag": "SWIPE →"},
         {"kind": "gurbani", "gurbani": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥", "source": "ਜਪੁਜੀ ਸਾਹਿਬ · Japji Sahib", "en": "In the ambrosial hours before dawn, chant the True Name and contemplate His glorious greatness."},
         {"kind": "point", "num": "01", "pa": "ਰਾਤ ਨੂੰ ਜਲਦੀ ਸੌਂਵੋ", "en": "Sleep early — Amrit Vela starts the night before"},
         {"kind": "point", "num": "02", "pa": "ਰੋਜ਼ ਇੱਕੋ ਸਮੇਂ ਉੱਠੋ", "en": "Wake up at the same time every day"},
@@ -55,8 +55,8 @@
         {"kind": "point", "num": "04", "pa": "ਆਪਣਾ ਸਿਮਰਨ ਗਿਣੋ", "en": "Track your Simran in the Simran Karo app"},
         {"kind": "cta", "pa": "ਕੱਲ੍ਹ ਸਵੇਰੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ", "en": "Start tomorrow morning · simrankaro.com"}
       ],
-      "caption_pa": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥\nਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਲਈ 5 ਸੌਖੇ ਕਦਮ 🌅",
-      "caption_en": "5 simple steps to build an Amrit Vela habit. Save this post and start tomorrow morning."
+      "caption_pa": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ ਵਡਿਆਈ ਵੀਚਾਰੁ ॥\nਅੰਮ੍ਰਿਤ ਵੇਲੇ ਦੀ ਆਦਤ ਲਈ 4 ਸੌਖੇ ਕਦਮ 🌅",
+      "caption_en": "4 simple steps to build an Amrit Vela habit. Save this post and start tomorrow morning."
     },
     {
       "id": 5, "format": "image", "theme": "Gurbani — inspire others (share the app)",
