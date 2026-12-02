@@ -113,7 +113,8 @@ def gurbani_panel(img, s, W, y0, y1):
     src = s["source"].split(" · ")
     y = block(d, src[0], PA_R, 34, SAFFRON, y, W, W - 220, max_lines=1) + 6
     if len(src) > 1:
-        y = block(d, src[1], EN_R, 28, SAFFRON, y, W, W - 220, max_lines=1)
+        gm = any("਀" <= ch <= "੿" for ch in src[1])  # Gurmukhi needs the Gurmukhi font
+        y = block(d, src[1], PA_R if gm else EN_R, 28, SAFFRON, y, W, W - 220, max_lines=1)
     y += 40
     d.line([(W / 2 - 80, y), (W / 2 + 80, y)], fill=(255, 190, 90), width=2)
     block(d, s["en"], EN_R, 36, WHITE, y + 40, W, W - 240, max_lines=5)
