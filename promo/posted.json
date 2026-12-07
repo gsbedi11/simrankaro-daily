@@ -86,5 +86,20 @@
     "status": "posted",
     "ig_media_id": "18647816662020791",
     "fb_post_id": "332872393769015_1155373830404539"
+  },
+  {
+    "date": "2026-12-07",
+    "id": 12,
+    "format": "image",
+    "status": "skipped-unverified",
+    "note": "2nd line 'ਸੋ ਸੁਖੀਆ ਜਿਸੁ ਨਾਮੁ ਅਧਾਰੁ' not found in SGGS; Ang 954 reads 'ਮੰਨੇ ਨਾਉ ਸੋਈ ਜਿਣਿ ਜਾਇ'"
+  },
+  {
+    "date": "2026-12-07",
+    "id": 13,
+    "format": "reel",
+    "status": "posted",
+    "ig_media_id": "17905073457674149",
+    "fb_post_id": "332872393769015_1156492406959348"
   }
 ]
