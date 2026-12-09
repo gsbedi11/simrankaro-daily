@@ -187,6 +187,77 @@
       ],
       "caption_pa": "ਦੁਨੀਆ ਭਰ ਦੀ ਸੰਗਤ ਮਿਲ ਕੇ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ ਕਰ ਰਹੀ ਹੈ 🌍🙏",
       "caption_en": "Sangat from all over the world doing Waheguru Simran together. Join them on the Simran Karo leaderboard."
+    },
+    {
+      "id": 15, "format": "image", "theme": "Gurbani — Naam japo, and others are saved along",
+      "gurbani": "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥ ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥",
+      "source": "ਜਪੁਜੀ ਸਾਹਿਬ · Japji Sahib",
+      "en": "Those who meditated on the Naam, their efforts are complete. O Nanak, their faces are radiant, and many are saved along with them.",
+      "caption_pa": "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥\nਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥ 🙏",
+      "caption_en": "Japo Naam, and bring your sangat along. Do Waheguru Simran daily with the Simran Karo app and share it with your family and friends."
+    },
+    {
+      "id": 16, "format": "reel", "theme": "Gurbani — Simran while standing, sitting, resting",
+      "scenes": [
+        {"gurbani": "ਊਠਤ ਬੈਠਤ ਸੋਵਤ ਨਾਮ ॥ ਕਹੁ ਨਾਨਕ ਜਨ ਕੈ ਸਦ ਕਾਮ ॥", "source": "ਸੁਖਮਨੀ ਸਾਹਿਬ · Sukhmani Sahib", "en": "Standing up, sitting down and even at rest, the Naam. Says Nanak, this is the constant work of the Lord's humble servant.", "vo": "गुरबाणी कहती है — उठते, बैठते और सोते हुए भी नाम से जुड़े रहना, यही प्रभु के सेवक का सदा का काम है।", "sub": "Gurbani kehti hai — uthte, baithte aur sote hue bhi Naam se jude rehna, yahi Prabhu ke sevak ka sada ka kaam hai."},
+        {"pa": "ਹਰ ਥਾਂ ਸਿਮਰਨ", "en": "Simran anywhere — at work, on the road, at home", "vo": "काम पर, सफ़र में, घर पर — वाहेगुरु सिमरन कहीं भी कीजिए।", "sub": "Kaam par, safar mein, ghar par — Waheguru Simran kahin bhi kijiye."},
+        {"pa": "ਸਿਮਰਨ ਕਾਊਂਟਰ ਹਮੇਸ਼ਾ ਨਾਲ", "en": "Your Simran counter, always with you", "vo": "सिमरन करो ऐप का सिमरन काउंटर हमेशा आपके साथ, और संगत का लीडरबोर्ड भी।", "sub": "Simran Karo app ka Simran counter hamesha aapke saath, aur sangat ka leaderboard bhi."},
+        {"pa": "ਅੱਜ ਹੀ ਡਾਊਨਲੋਡ ਕਰੋ", "en": "Download today · simrankaro.com", "vo": "आज ही डाउनलोड कीजिए। लिंक कैप्शन में है।", "sub": "Aaj hi download kijiye. Link caption mein hai."}
+      ],
+      "caption_pa": "ਊਠਤ ਬੈਠਤ ਸੋਵਤ ਨਾਮ ॥ ਕਹੁ ਨਾਨਕ ਜਨ ਕੈ ਸਦ ਕਾਮ ॥\nਹਰ ਥਾਂ, ਹਰ ਵੇਲੇ ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ 🙏",
+      "caption_en": "Standing, sitting, resting — keep Waheguru in your heart. Your Simran counter goes with you in the Simran Karo app."
+    },
+    {
+      "id": 17, "format": "carousel", "theme": "Your daily Sikhi routine in one app",
+      "slides": [
+        {"kind": "cover", "pa": "ਇੱਕ ਐਪ, ਸਾਰਾ ਦਿਨ ਗੁਰੂ ਨਾਲ", "en": "One app, your whole day with Guru Ji", "tag": "SWIPE →"},
+        {"kind": "point", "num": "01", "pa": "ਸਵੇਰੇ: ਰੋਜ਼ ਦਾ ਹੁਕਮਨਾਮਾ", "en": "Morning: read the daily Hukamnama"},
+        {"kind": "point", "num": "02", "pa": "ਨਿਤਨੇਮ ਦੀਆਂ ਬਾਣੀਆਂ", "en": "Nitnem banis, right in the app"},
+        {"kind": "point", "num": "03", "pa": "ਦਿਨ ਭਰ: ਵਾਹਿਗੁਰੂ ਸਿਮਰਨ", "en": "Through the day: count your Waheguru Simran"},
+        {"kind": "point", "num": "04", "pa": "ਸੰਗਤ ਨਾਲ ਜੁੜੋ", "en": "See the global sangat leaderboard"},
+        {"kind": "cta", "pa": "ਅੱਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ", "en": "Start today · simrankaro.com"}
+      ],
+      "caption_pa": "ਹੁਕਮਨਾਮਾ, ਨਿਤਨੇਮ, ਸਿਮਰਨ ਅਤੇ ਸੰਗਤ — ਸਾਰਾ ਦਿਨ ਗੁਰੂ ਨਾਲ 🙏",
+      "caption_en": "Daily Hukamnama in the morning, Nitnem, Waheguru Simran through the day and the global sangat leaderboard — all in the Simran Karo app."
+    },
+    {
+      "id": 18, "format": "image", "theme": "Engagement question — favourite Nitnem bani",
+      "headline_pa": "ਤੁਹਾਡੀ ਮਨਪਸੰਦ ਨਿਤਨੇਮ ਬਾਣੀ ਕਿਹੜੀ ਹੈ?",
+      "en": "Which Nitnem bani is closest to your heart? Tell us in the comments",
+      "sub_pa": "ਕਮੈਂਟ ਵਿੱਚ ਲਿਖੋ 🙏",
+      "caption_pa": "ਤੁਹਾਡੀ ਮਨਪਸੰਦ ਨਿਤਨੇਮ ਬਾਣੀ ਕਿਹੜੀ ਹੈ? ਕਮੈਂਟ ਵਿੱਚ ਦੱਸੋ 🙏",
+      "caption_en": "Which Nitnem bani is closest to your heart? Comment below — and read your Nitnem daily in the Simran Karo app."
+    },
+    {
+      "id": 19, "format": "reel", "theme": "Nitnem in the app",
+      "scenes": [
+        {"pa": "ਨਿਤਨੇਮ ਨਾ ਛੁੱਟੇ", "en": "Never miss your Nitnem", "vo": "क्या भागदौड़ में कभी आपका नितनेम छूट जाता है?", "sub": "Kya bhaagdaud mein kabhi aapka Nitnem chhoot jaata hai?"},
+        {"pa": "ਸਾਰੀਆਂ ਬਾਣੀਆਂ ਇੱਕ ਥਾਂ", "en": "Nitnem banis in one place", "vo": "सिमरन करो ऐप में नितनेम की बाणियाँ एक ही जगह, जब चाहें पढ़िए।", "sub": "Simran Karo app mein Nitnem ki baaniyaan ek hi jagah, jab chahein padhiye."},
+        {"pa": "ਹੁਕਮਨਾਮਾ ਤੇ ਸਿਮਰਨ ਵੀ", "en": "Plus daily Hukamnama & Simran counter", "vo": "साथ में रोज़ का हुकमनामा और वाहेगुरु सिमरन काउंटर।", "sub": "Saath mein roz ka Hukamnama aur Waheguru Simran counter."},
+        {"pa": "ਅੱਜ ਹੀ ਡਾਊਨਲੋਡ ਕਰੋ", "en": "Download · simrankaro.com", "vo": "लिंक कैप्शन में है। वाहेगुरु जी का खालसा, वाहेगुरु जी की फ़तेह।", "sub": "Link caption mein hai. Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh."}
+      ],
+      "caption_pa": "ਨਿਤਨੇਮ ਦੀਆਂ ਬਾਣੀਆਂ, ਹੁਕਮਨਾਮਾ ਅਤੇ ਸਿਮਰਨ — ਇੱਕ ਐਪ ਵਿੱਚ 📿",
+      "caption_en": "Keep your Nitnem with you every day. Nitnem banis, daily Hukamnama and Simran counter in the Simran Karo app."
+    },
+    {
+      "id": 20, "format": "carousel", "theme": "Simran with every breath",
+      "slides": [
+        {"kind": "cover", "pa": "ਸਾਹ ਸਾਹ ਨਾਲ ਸਿਮਰਨ", "en": "Simran with every breath", "tag": "SWIPE →"},
+        {"kind": "gurbani", "gurbani": "ਸਾਸਿ ਸਾਸਿ ਸਿਮਰਹੁ ਗੋਬਿੰਦ ॥ ਮਨ ਅੰਤਰ ਕੀ ਉਤਰੈ ਚਿੰਦ ॥", "source": "ਸੁਖਮਨੀ ਸਾਹਿਬ · Sukhmani Sahib", "en": "With each and every breath, remember the Lord of the Universe, and the worry within your mind shall depart."},
+        {"kind": "point", "num": "01", "pa": "ਛੋਟੀ ਸ਼ੁਰੂਆਤ ਕਰੋ", "en": "Start small — a few minutes every day"},
+        {"kind": "point", "num": "02", "pa": "ਆਪਣਾ ਸਿਮਰਨ ਗਿਣੋ", "en": "Count your Simran in the app"},
+        {"kind": "cta", "pa": "ਸਿਮਰਨ ਕਰੋ", "en": "Download · simrankaro.com"}
+      ],
+      "caption_pa": "ਸਾਸਿ ਸਾਸਿ ਸਿਮਰਹੁ ਗੋਬਿੰਦ ॥ ਮਨ ਅੰਤਰ ਕੀ ਉਤਰੈ ਚਿੰਦ ॥ 🙏",
+      "caption_en": "Simran with every breath. Start with a few minutes a day and count your Waheguru Simran in the Simran Karo app."
+    },
+    {
+      "id": 21, "format": "image", "theme": "Gurbani — recognise your origin",
+      "gurbani": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ॥",
+      "source": "ਆਸਾ ਮਹਲਾ ੩ · Ang 441",
+      "en": "O my mind, you are the embodiment of the Divine Light — recognise your own origin.",
+      "caption_pa": "ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ ਆਪਣਾ ਮੂਲੁ ਪਛਾਣੁ ॥ ✨",
+      "caption_en": "Recognise your origin. Spend a few moments in Waheguru Simran today with the Simran Karo app."
     }
   ]
 }
