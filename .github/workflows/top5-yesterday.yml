@@ -1,0 +1,66 @@
+name: Yesterday's Top 5 leaderboard image
+
+# Fetches the live data from simrankaro.com, draws top5/images/DATE.jpg and
+# top5/captions/DATE.txt with make_top5.py, and commits them. The daily 11 AM
+# Claude task starts this with workflow_dispatch and then only posts to IG/FB.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date being shown, YYYY-MM-DD (blank = yesterday in IST)"
+        required: false
+        default: ""
+      api_url:
+        description: "API URL holding top5_yesterday (blank = global-stats.php)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: top5-yesterday
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Fetch data and draw
+        id: draw
+        run: |
+          set -euo pipefail
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Kolkata date -d yesterday +%F); fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          URL="${{ inputs.api_url }}"
+          if [ -z "$URL" ]; then URL="https://www.simrankaro.com/api/global-stats.php"; fi
+          for i in 1 2 3; do
+            if curl -fsS --max-time 30 -A "Mozilla/5.0 (simrankaro-daily bot)" "$URL" -o /tmp/stats.json; then
+              break
+            fi
+            echo "fetch attempt $i failed"; sleep 10
+            [ "$i" = 3 ] && exit 1
+          done
+          cat /tmp/stats.json; echo
+          python3 make_top5.py /tmp/stats.json "$DATE"
+
+      - name: Commit
+        run: |
+          DATE="${{ steps.draw.outputs.date }}"
+          git config user.name "simrankaro-bot"
+          git config user.email "simrankaro-bot@users.noreply.github.com"
+          git add "top5/images/$DATE.jpg" "top5/captions/$DATE.txt" "top5/data/$DATE.json"
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "Top 5 image $DATE"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
